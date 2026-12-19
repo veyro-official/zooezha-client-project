@@ -4,9 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && npm run check:export-assets",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:export-assets": "node scripts/check-export-assets.mjs"
   },
   "dependencies": {
     "next": "^15.3.3",
